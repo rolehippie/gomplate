@@ -4,7 +4,7 @@
 gomplate_version: 5.3.1
 
 # @var gomplate_arch:description: Architecture of the static binary
-gomplate_arch: "{{ 'arm64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else 'amd64' }}"
+gomplate_arch: "{{ {'x86_64': 'amd64', 'i386': '386', 'i686': '386', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv6l': 'armv6', 'armv7l': 'armv7', 'ppc64le': 'ppc64le', 's390x': 's390x'}.get(ansible_facts['architecture'], 'amd64') }}"
 
 # @var gomplate_download:description: URL to the archive of the release to install
 gomplate_download: "https://github.com/hairyhenderson/gomplate/releases/download/v{{ gomplate_version }}/gomplate_linux-{{ gomplate_arch }}"
