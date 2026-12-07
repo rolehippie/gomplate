@@ -1,5 +1,35 @@
 # Changelog
 
+## [4.8.0](https://github.com/rolehippie/gomplate/compare/v4.7.1...v4.8.0) (2026-12-07)
+
+* automated release update [skip ci] ([f882348](https://github.com/rolehippie/gomplate/commit/f88234841d6606702d68725d5bfa3ce0f3894f2a))
+* automated release update [skip ci] ([927abc9](https://github.com/rolehippie/gomplate/commit/927abc9dfb5a9ead4af0ac47a6d94e1465c38a04))
+* automated release update [skip ci] ([66c33ec](https://github.com/rolehippie/gomplate/commit/66c33ec553390ded07102699dfe18a0dc82ad122))
+* automated release update [skip ci] ([c6bf569](https://github.com/rolehippie/gomplate/commit/c6bf569df051aa5b33211004d31897afde8fd89b))
+
+### Features
+
+* extend arch detection list to all available values ([0363d62](https://github.com/rolehippie/gomplate/commit/0363d620d55b22710ab39cbdc842adf6b7b25277))
+
+### Dependencies
+
+* **mise:** update dependency pipx:ansible-core to v2.22.0 ([#87](https://github.com/rolehippie/gomplate/issues/87)) ([11b9a0e](https://github.com/rolehippie/gomplate/commit/11b9a0e90a11cfddb4c4c41b369002d822249cb7))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#97](https://github.com/rolehippie/gomplate/issues/97)) ([efded3e](https://github.com/rolehippie/gomplate/commit/efded3ef7dd56fdb6e3caa63845529dd99092ef6))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.4 ([#91](https://github.com/rolehippie/gomplate/issues/91)) ([cb17922](https://github.com/rolehippie/gomplate/commit/cb17922231e2923be2c8eb6827ffa4c354091ba0))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#93](https://github.com/rolehippie/gomplate/issues/93)) ([f488a3b](https://github.com/rolehippie/gomplate/commit/f488a3b55c79d09c8e6c8227a80b83dab3a9ac37))
+* **mise:** update dependency pipx:ansible-lint to v26.11.0 ([#89](https://github.com/rolehippie/gomplate/issues/89)) ([68f83f5](https://github.com/rolehippie/gomplate/commit/68f83f527e05fdd7f3cff05033364d446dda9db5))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#94](https://github.com/rolehippie/gomplate/issues/94)) ([47918ac](https://github.com/rolehippie/gomplate/commit/47918ac82671c14b368731e3b6eab81e3a4bfc1b))
+* **mise:** update dependency pipx:molecule to v26.11.0 ([#90](https://github.com/rolehippie/gomplate/issues/90)) ([e13ff7c](https://github.com/rolehippie/gomplate/commit/e13ff7c46ccb690877b2cefd2684065f7e7780a7))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#95](https://github.com/rolehippie/gomplate/issues/95)) ([0cefd35](https://github.com/rolehippie/gomplate/commit/0cefd354deffe31c16d2a9fac030d083be63edac))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#99](https://github.com/rolehippie/gomplate/issues/99)) ([b741e87](https://github.com/rolehippie/gomplate/commit/b741e876ad8cd6fdd868698446c56d16f8b6403c))
+* **mise:** update dependency prek to v0.5.10 ([#88](https://github.com/rolehippie/gomplate/issues/88)) ([add0df8](https://github.com/rolehippie/gomplate/commit/add0df8e6812876f384ea4472be708cd87177f90))
+* **mise:** update dependency prek to v0.5.11 ([#92](https://github.com/rolehippie/gomplate/issues/92)) ([6f15e3a](https://github.com/rolehippie/gomplate/commit/6f15e3a5a65aa5290200e5400864be4941f82181))
+* **mise:** update dependency prek to v0.5.12 ([#96](https://github.com/rolehippie/gomplate/issues/96)) ([4d5b153](https://github.com/rolehippie/gomplate/commit/4d5b15382b1f166735a76107c93927c9f7c7af52))
+* **mise:** update dependency prek to v0.5.9 ([#86](https://github.com/rolehippie/gomplate/issues/86)) ([54ccf33](https://github.com/rolehippie/gomplate/commit/54ccf331df3829cbe975c89136e5757be84a5575))
+* **mise:** update dependency prek to v0.6.0 ([#98](https://github.com/rolehippie/gomplate/issues/98)) ([1473e93](https://github.com/rolehippie/gomplate/commit/1473e93a4662a1825c68b107f67c7ccc0075c4e4))
+* **mise:** update dependency prek to v0.6.1 ([#100](https://github.com/rolehippie/gomplate/issues/100)) ([55238aa](https://github.com/rolehippie/gomplate/commit/55238aa392d0ec5a3506c88c44377529d18224b0))
+* **mise:** update node.js to v26 ([#85](https://github.com/rolehippie/gomplate/issues/85)) ([f1d6737](https://github.com/rolehippie/gomplate/commit/f1d6737fccc856b2b43ee9369048b1f722409d6e))
+
 ## [4.7.1](https://github.com/rolehippie/gomplate/compare/v4.7.0...v4.7.1) (2026-10-26)
 
 ### Dependencies
