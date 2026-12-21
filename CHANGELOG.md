@@ -1,5 +1,15 @@
 # Changelog
 
+## [4.8.1](https://github.com/rolehippie/gomplate/compare/v4.8.0...v4.8.1) (2026-12-21)
+
+* automated readme update [skip ci] ([0fad3eb](https://github.com/rolehippie/gomplate/commit/0fad3eb4ae7ccbece5d6d98551317a9f2fd75a4a))
+* automated release update [skip ci] ([18532d3](https://github.com/rolehippie/gomplate/commit/18532d316eff5ef69b0212f3c94ceccfda50389a))
+
+### Dependencies
+
+* **mise:** update dependency prek to v0.6.2 ([#102](https://github.com/rolehippie/gomplate/issues/102)) ([c73906d](https://github.com/rolehippie/gomplate/commit/c73906d7bc52ef393cd6ae307f9f4e57d076bb75))
+* **patch:** update dependency hairyhenderson/gomplate to v5.3.2 ([#101](https://github.com/rolehippie/gomplate/issues/101)) ([b21441d](https://github.com/rolehippie/gomplate/commit/b21441db85d00cdea14bd8bdb871bbbe6244c6bf))
+
 ## [4.8.0](https://github.com/rolehippie/gomplate/compare/v4.7.1...v4.8.0) (2026-12-07)
 
 * automated release update [skip ci] ([f882348](https://github.com/rolehippie/gomplate/commit/f88234841d6606702d68725d5bfa3ce0f3894f2a))
