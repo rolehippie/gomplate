@@ -60,7 +60,7 @@ Version of the release to install
 #### Default value
 
 ```YAML
-gomplate_version: 5.3.2
+gomplate_version: 5.3.3
 ```
 
 ## Discovered Tags
