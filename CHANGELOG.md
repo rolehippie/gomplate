@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.8.2](https://github.com/rolehippie/gomplate/compare/v4.8.1...v4.8.2) (2026-12-28)
+
+* automated readme update [skip ci] ([9ba88a0](https://github.com/rolehippie/gomplate/commit/9ba88a01b0d2d3e1a32577e1438a824ce6a58048))
+
+### Dependencies
+
+* **patch:** update dependency hairyhenderson/gomplate to v5.3.3 ([#103](https://github.com/rolehippie/gomplate/issues/103)) ([46c8bd5](https://github.com/rolehippie/gomplate/commit/46c8bd51f7af8b482e183354b06000f97f16984c))
+
 ## [4.8.1](https://github.com/rolehippie/gomplate/compare/v4.8.0...v4.8.1) (2026-12-21)
 
 * automated readme update [skip ci] ([0fad3eb](https://github.com/rolehippie/gomplate/commit/0fad3eb4ae7ccbece5d6d98551317a9f2fd75a4a))
